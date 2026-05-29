@@ -1,0 +1,4 @@
+/* Entry point spécifique pour le CSS des PDF */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
